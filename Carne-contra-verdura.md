@@ -4,6 +4,6 @@ Burger
 ---
 Tomato
 ---
-![Tomate](https://github.com/EnginyeriaSofwareUB/ES2017F2/blob/master/tomato.jpg)
+![Tomate](https://github.com/EnginyeriaSofwareUB/ES2017F2/blob/master/tomates.jpg)
 
 **In progress**
