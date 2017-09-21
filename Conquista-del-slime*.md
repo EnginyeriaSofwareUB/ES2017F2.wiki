@@ -28,3 +28,8 @@
     * Casillas elementales
     * Casillas inaccesibles
     * Sin casillas
+
+### Bocetos:
+Slimes
+---
+![Slimes](
