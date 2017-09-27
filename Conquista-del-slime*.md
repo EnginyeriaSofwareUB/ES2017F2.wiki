@@ -32,4 +32,4 @@
 ### Bocetos:
 Slimes
 ---
-![Slimes](https://github.com/EnginyeriaSofwareUB/ES2017F2/blob/master/slimes.jpg)
+![Slimes](https://github.com/EnginyeriaSofwareUB/ES2017F2/blob/master/Wiki%20Resources/slimes.jpg)
