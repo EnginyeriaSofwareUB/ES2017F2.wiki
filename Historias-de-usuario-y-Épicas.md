@@ -2,7 +2,7 @@
 
 |Code |Epica |
 |-------|-------|
-|1| Play|
+|1| Menu principal de juego|
 |2|Multiplayer online|
 |3| Tutorial|
 |4| Juego|
