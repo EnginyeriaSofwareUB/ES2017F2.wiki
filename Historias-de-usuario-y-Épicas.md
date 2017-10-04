@@ -9,6 +9,7 @@
 | Jugador  | Tener tutorial | Ententer como jugar mejor  |
 | Jugador  | Seleccionar un mapa | Jugar en ese mapa |
 | Jugador  | Configurar una partida | Para jugar con las opciones que seleccione   |
+| Jugador  | Configurar la IA | Tener un reto contra el que jugar |
 | Jugador  | Seleccionar mi personaje | Decirle que haga algo   |
 | Jugador  | Abrir el menu |  Salir o seguir jugando  |
 | Jugador  | Hacer una accion |  Poder ganar  |
