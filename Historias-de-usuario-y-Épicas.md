@@ -1,5 +1,13 @@
 # Toda la información de historias de usuario y épicas:
 
+|Code |Epica |
+|-------|-------|
+|1| Play|
+|2|Multiplayer online|
+|3| Tutorial|
+|4| Juego|
+|5| Interfaz grafica|
+
 |Number | Como     |     Quiero     |  Para  |
 |-------|:--------:|----------------|--------|
 |1.0| Jugador |  Empezar una partida | Poder jugar |
