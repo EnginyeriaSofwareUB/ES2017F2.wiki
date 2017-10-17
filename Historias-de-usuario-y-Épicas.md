@@ -18,13 +18,14 @@
 |1.0.0| Jugador  | Seleccionar un mapa | Jugar en ese mapa |
 |1.0.1| Jugador  | Configurar una partida | Para jugar con las opciones que seleccione   |
 |1.0.2| Jugador  | Configurar la IA | Tener un reto contra el que jugar |
-|1.0.3| Jugador  | Seleccionar mi personaje | Decirle que haga algo   |
 |4.0| Jugador  | Abrir el menu |  Salir o seguir jugando  |
 |4.1| Jugador  | Hacer una accion |  Poder ganar  |
 |4.2| Jugador  | Seleccionar un enemigo |  Saber su estado  |
 |4.3| Jugador  | Seleccionar una casilla |  Tener informacion  |
 |4.4| Jugador  | Hacer zoom |  Ver el mapa bien  |
 |4.5| Jugador  | Girar la cámara|  Planear mejor la estrategia  |
+|4.6| Jugador  | Tener un mapa|  Poder jugar sobre él  |
+|4.7| Jugador  | Seleccionar mi personaje | Decirle que haga algo   |
 |4.1.0| Slime | Poder moverme  |  Posicionarme  |
 |4.1.1| Slime | Poder atacar | Derrotar al enemigo   |
 |4.1.2| Slime | Poder dividirme | Ganar control   |
