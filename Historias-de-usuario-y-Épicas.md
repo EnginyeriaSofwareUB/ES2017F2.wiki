@@ -28,6 +28,7 @@
 |4.7| Jugador  | Seleccionar mi personaje | Decirle que haga algo   |
 |4.8| Jugador  | Tener un sistema de turnos | Jugar por turnos   |
 |4.9| Jugador  | Poder manejar varios slimes | Ganar control   |
+|4.10| Jugador  | Poder escuchar el sonido del juego | Aumentar la inmersión en el juego|
 |4.1.0| Slime | Poder moverme  |  Posicionarme  |
 |4.1.1| Slime | Poder atacar | Derrotar al enemigo   |
 |4.1.2| Slime | Poder dividirme | Ganar control   |
